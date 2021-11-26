@@ -9,15 +9,15 @@
 
 ---
 
-# **1. oracleJDK 와 openJDK 와 AdoptOpenJDK 의 차이?**
+# **1. OracleJDK 와 OpenJDK 와 AdoptOpenJDK 의 차이?**
 
-위에 에러는 결론적으로 `openJDk -> AdoptOpenJDK 로 변경` 하니 해결되었다. 왜 그럴까? 
+위에 에러는 결론적으로 `OpenJDK -> AdoptOpenJDK 로 변경` 하니 해결되었다. 왜 그럴까? 
 
-문제의 시작은 oracleJDK 로 부터 나왔다.  `주 쟁점이 유료화` 였다.  학생 신분에서는 oracleJDK 가 유료화 된 부분에 큰 영향이 없어 고민할 기회가 없었던 것 같다.
+문제의 시작은 OracleJDK 로 부터 나왔다.  `주 쟁점이 유료화` 였다.  학생 신분에서는 OracleJDK 가 유료화 된 부분에 큰 영향이 없어 고민할 기회가 없었던 것 같다.
 
 <br>
 
-> 1.1 oracleJDK 와 openJDK 의 차이
+> 1.1 OracleJDK 와 OpenJDK 의 차이
 
 - JDK 의 종류가 2개인데, `Oracle JDK는 폐쇄적인 상업 코드 기반(부분 유료`)이고 또 다른 하나는 `오픈 소스 기반의 OpenJDK(무료)`이다.
 
@@ -26,11 +26,11 @@
 - oracle 은 3년 마다 릴리즈, OpenJDK 6개월마다 릴리즈를 한다고 한다. 
 <br>
 
-> 1.2 openJDK 와 AdoptOpenJDK 의 차이 
+> 1.2 OpenJDK 와 AdoptOpenJDK 의 차이 
 
-결론이다. `AdoptOpenJDK`는 커뮤니티에 의해 무료로 제공되고 있는 **OpenJDK 호환** 바이너리이다.  즉 openJDK가 상위 개념, AdoptOpenJDK 가 하위 개념이다.
+결론이다. `AdoptOpenJDK`는 커뮤니티에 의해 무료로 제공되고 있는 **OpenJDK 호환** 바이너리이다.  즉 OpenJDK가 상위 개념, AdoptOpenJDK 가 하위 개념이다.
 
-openJDK 는 oracle 로 부터 TCK 인증을 받지 못해서 부분적으로 호환 문제가 발생했었는데, 그 문제를 하기 위해 호환 바이너리인 AdoptOpenJDK를 만들었다고 한다.
+OpenJDK 는 Oracle 로 부터 TCK 인증을 받지 못해서 부분적으로 호환 문제가 발생했었는데, 그 문제를 하기 위해 호환 바이너리인 AdoptOpenJDK를 만들었다고 한다.
 
 내가 겪은 에러가 호환 문제와 관련이 있던 것 같다. java로 개발을 하며 JDK가 필요한 것은 알았지만, JDK에 종류와 차이에는 무지했다.  
 
