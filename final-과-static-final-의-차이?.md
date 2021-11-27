@@ -1,9 +1,9 @@
 # **매직 넘버/매직 리터럴을 static final로 선언하는 이유가 뭘까?**
-기능을 구현하며 범위를 표현하거나, 출력문을 사용하면서 이전에 읽었던
+범위를 표현하거나, 출력문을 사용하면서 이전에 읽었던 [자바 코딩의기술](https://github.com/Java-Awesome/Javawesome_reading_book/blob/main/%EC%9E%90%EB%B0%94_%EC%BD%94%EB%94%A9%EC%9D%98%EA%B8%B0%EC%88%A0/2%EC%9E%A5/2%EC%9E%A5_%ED%97%88%EC%88%98%EC%A7%84.md#02--%EC%BD%94%EB%93%9C-%EC%8A%A4%ED%83%80%EC%9D%BC-%EB%A0%88%EB%B2%A8-%EC%97%85) 내용 중 매직넘버를 상수로 대체 하라는 내용이 떠올랐다.
 
-[자바 코딩의기술](https://github.com/Java-Awesome/Javawesome_reading_book/blob/main/%EC%9E%90%EB%B0%94_%EC%BD%94%EB%94%A9%EC%9D%98%EA%B8%B0%EC%88%A0/2%EC%9E%A5/2%EC%9E%A5_%ED%97%88%EC%88%98%EC%A7%84.md#02--%EC%BD%94%EB%93%9C-%EC%8A%A4%ED%83%80%EC%9D%BC-%EB%A0%88%EB%B2%A8-%EC%97%85) 내용 중 매직넘버를 상수로 대체 하라는 내용이 떠올랐다.
+그래서 static final 을 사용해서 구현했는데, 
 
-그래서 static final 을 사용해서 구현했는데, 문득 불변함을 표시하고 변수명으로 사용 의미를 표현하려면 final로도 충분하지 않나? 라는 생각이 들었다.
+문득 불변함을 표시하고 변수명으로 사용 의미를 표현하려면 final로도 충분하지 않나? 라는 생각이 들었다.
 
 # **매직 넘버/매직 리터럴**
 프로그래밍에서 상수로 선언하지 않은 숫자를 매직 넘버, 문자열을 매직 리터럴이라고 한다.
