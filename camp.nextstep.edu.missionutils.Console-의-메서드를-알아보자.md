@@ -33,8 +33,9 @@ return sourceClosedField.getBoolean(scanner); // // Scanner 객체가 있는지?
 <br>
 
 # **느낀점**
+```
 기존에 유사한 API 가 있는데 새로 만드신 이유가 궁금하다! Scanner 내부도 살펴봐야겠다.
-
+```
 # **참고**
 - camp.nextstep.edu.missionutils.Console
 - [Field 클래스](https://junhyunny.blogspot.com/2019/03/field-getdeclaredfields-setaccessible.html)
